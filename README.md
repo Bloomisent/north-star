@@ -6,11 +6,11 @@ This time, it's going to be a Operating System targeting x86-64 devices - **Nort
 # Build
 
 To build, simply `cd` into the root directory of the project and run the following:
-`make clean
- make
- make run`
+`make clean && make && make run`
 
- Please report any bugs you may find - it will help a lot.
+Note, to build this you will need: `nasm`, `ld`, `qemu` and `g++`. Otherwise, you will be unable to build the project (without substitutes).
+
+Please report any bugs you may find - it will help a lot.
  
  # NOTICE:
 
