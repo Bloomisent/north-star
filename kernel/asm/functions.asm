@@ -1,4 +1,4 @@
-section .text:
+section .text
 global asm_sub
 
 asm_sub:

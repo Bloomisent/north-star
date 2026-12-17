@@ -21,6 +21,7 @@ static void print(const char* text)
 
     while (*text)
     {
+        if (*text == '\n') { position = (position / 80 + 1) * 80; ++text; continue; }
         VGA[position++] =
             (WHITE_ON_BLACK << 8) | static_cast<uint8_t>(*text++);
     }
