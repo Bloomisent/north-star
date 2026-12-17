@@ -1,7 +1,7 @@
 # Introduction
 
 Hey, Bloomisent here! Another project (i know im project hopping :/ ) yet again!
-This time, it's going to be a Operating System targeting x86-64 devices - #**North Star**
+This time, it's going to be a Operating System targeting x86-64 devices - **North Star**
 
 # Build
 
