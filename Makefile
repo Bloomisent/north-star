@@ -20,7 +20,8 @@ $(BUILD_DIR)/main.bin: $(BUILD_DIR)/main.asm:
 	$(ASM) $(BUILD_DIR)/main.asm -f bin -o $(BUILD_DIR)/main.bin:
 
 clean:
-	rm -rf build/*
+	rm -f $(BUILD_DIR)/$(BUILD_NAME)
+	rm -rf $(BUILD_DIR)
 
 run:
 	$(QEMU) -fda $(BUILD_DIR)/$(BUILD_NAME)
