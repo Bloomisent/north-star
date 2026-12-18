@@ -12,7 +12,7 @@ BUILD_NAME = northstar.img
 # tasks
 .PHONY: run
 
-$(BUILD_DIR)/$(BUILD_NAME): $(BUILD_DIR)/$(BUILD_NAME):
+$(BUILD_DIR)/$(BUILD_NAME): $(BUILD_DIR)/main.bin:
 	cp $(BUILD_DIR)/main.bin $(BUILD_DIR)/$(BUILD_NAME)
 	truncate -s 1440k $(BUILD_DIR)/$(BUILD_NAME)
 
