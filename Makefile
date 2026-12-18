@@ -18,7 +18,7 @@ $(BUILD_DIR)/$(BUILD_NAME): $(BUILD_DIR)/$(OBJS)/boot/main.bin
 	cp $(BUILD_DIR)/$(OBJS)/boot/main.bin $(BUILD_DIR)/$(BUILD_NAME)
 	truncate -s 1440k $(BUILD_DIR)/$(BUILD_NAME)
 
-$(BUILD_DIR)/$(OBJS)/boot/main.bin: $(SRC_DIR)/main.asm
+$(BUILD_DIR)/$(OBJS)/boot/main.bin: $(SRC_DIR)/boot/main.asm
 	$(ASM) $(SRC_DIR)/boot/main.asm -f bin -o $(BUILD_DIR)/$(OBJS)/boot/main.bin:
 
 clean:
