@@ -6,7 +6,7 @@ QEMU = qemu-system-x86_64
 SRC_DIR = src
 BUILD_DIR = build
 
-OBJS = "objects"
+OBJS = objects
 
 # other
 BUILD_NAME = northstar.img
