@@ -14,6 +14,6 @@ Please report any bugs you may find - it will help a lot.
  
  # NOTICE:
 
- Do ***NOT*** expect regular updates to North Star. It aint the next Linux big dawg.
+ Do ***NOT*** expect regular updates to North Star. It aint the next Linux big dawg. Also, I my PC is not very good so I wont be able to do lots on this for now.
  Anyways, you are free to utilise North Star however you wish, just within legal bounds of course!
  Enjoy!
